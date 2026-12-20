@@ -426,7 +426,8 @@ Code formatting
 ---------------
 
 Do **not** add screenshots of code, use the ``<pre><code>`` tags in
-Redmine so we can search for the lines of code via Forger.
+Redmine so we can search for the lines of code via Forger. It is also worth
+mentioning that Redmine does not support Markdown but has its own format.
 
 External Links
 ---------------
