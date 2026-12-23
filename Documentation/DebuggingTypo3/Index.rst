@@ -39,11 +39,11 @@ Example setup:
     xdebug.client_host = localhost
     xdebug.max_nesting_level = 1000
 
-You should also configure the port (xdebug.client_port) if that should differ from the default (9003).
+If you do not use the default port (9003), set the port using `xdebug.client_port`.
 
-These are the settings of Xdebug 3. They replace the Xdebug 2 settings
-`xdebug.remote_enable`, `xdebug.remote_host` and `xdebug.remote_port`, see the
-`Xdebug upgrade guide <https://xdebug.org/docs/upgrade_guide>`__.
+These settings are for Xdebug 3. They replace the Xdebug 2 settings
+`xdebug.remote_enable`, `xdebug.remote_host` and `xdebug.remote_port` (see the
+`Xdebug upgrade guide <https://xdebug.org/docs/upgrade_guide>`__).
 
 Remember to restart your Webserver / php-fpm / Docker after you made your changes.
 
